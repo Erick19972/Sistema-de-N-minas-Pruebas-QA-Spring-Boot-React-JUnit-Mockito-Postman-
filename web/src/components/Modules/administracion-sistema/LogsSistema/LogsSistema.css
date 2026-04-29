@@ -1,0 +1,200 @@
+/* --- Estilos Globales (aplicados al body para el fondo general de la página) --- */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif; /* Puedes cambiar esta fuente si usas otra en tu proyecto */
+  background-color: #f0f2f5; /* Un gris muy claro para el fondo de la página */
+}
+
+/* --- logs-sistema-full-page-container: Contenedor que abarca toda la altura de la página y define el fondo --- */
+.logs-sistema-full-page-container {
+  min-height: 100vh; /* Asegura que el contenedor ocupe al menos toda la altura de la ventana */
+  background-color: #f0f2f5; /* El mismo gris claro para el fondo */
+  padding-bottom: 20px; /* Un pequeño padding en la parte inferior para que el contenido no se pegue al final */
+}
+
+/* --- logs-sistema-container: Contenedor principal del contenido, centrado y con padding --- */
+.logs-sistema-container {
+  max-width: 1200px; /* Ancho máximo del contenido */
+  margin: 0 auto;   /* Centra el contenedor horizontalmente */
+  padding: 16px;    /* Padding interno en todos los lados */
+  box-sizing: border-box; /* Asegura que el padding no incremente el ancho total */
+}
+
+/* logs-sistema-title: Estilos para el título principal "Logs de Sistema" */
+.logs-sistema-title {
+  font-size: 1.5rem;   /* Tamaño de fuente más chico (24px) */
+  font-weight: bold;   /* En negritas */
+  color: #495057;      /* Color de texto gris oscuro */
+  margin-bottom: 24px; /* Margen inferior para separarlo de los cuadros */
+  text-align: left;    /* Alineado a la izquierda */
+  padding-left: 5px;   /* Pequeño padding a la izquierda para un mejor espaciado visual */
+}
+
+/* logs-sistema-cards-wrapper: Contenedor de los dos cuadros superiores */
+.logs-sistema-cards-wrapper {
+  display: flex;       /* Usa Flexbox para colocar los cuadros en línea */
+  flex-wrap: wrap;     /* Permite que los cuadros se envuelvan a la siguiente línea si no hay espacio */
+  gap: 20px;           /* Espacio entre los cuadros */
+  justify-content: flex-start; /* Alinea los cuadros al inicio del contenedor */
+  margin-bottom: 30px; /* Margen inferior para separar de la sección de la tabla */
+}
+
+/* logs-sistema-card: Estilos para cada uno de los dos cuadros individuales */
+.logs-sistema-card {
+  background-color: #fff;                 /* Fondo blanco */
+  padding: 25px 20px;                     /* Padding interno (vertical y horizontal) */
+  border-radius: 5px;                     /* Bordes ligeramente redondeados */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08); /* Sombra sutil */
+  display: flex;                          /* Usa Flexbox para el contenido interno */
+  flex-direction: column;                 /* Los elementos internos se apilan verticalmente */
+  align-items: center;                    /* Centra los elementos horizontalmente */
+  justify-content: center;                /* Centra los elementos verticalmente */
+  text-align: center;                     /* Alinea el texto al centro */
+  flex: 1;                                /* Permite que cada cuadro ocupe un espacio equitativo */
+  min-width: 280px;                       /* Ancho mínimo para cada cuadro */
+  /* Calcula el ancho máximo para que 2 cuadros quepan con el gap */
+  max-width: calc(50% - 10px);
+  box-sizing: border-box;                 /* Incluye padding y border en el ancho/alto */
+  border: 1px solid #e0e0e0;              /* Borde sutil */
+}
+
+/* logs-sistema-card-label: Estilos para la etiqueta dentro de cada cuadro (ej. "Usuarios Activos:") */
+.logs-sistema-card-label {
+  color: #6c757d;      /* Color de texto gris */
+  font-size: 0.9rem;   /* Tamaño de fuente */
+  font-weight: 500;    /* Grosor de fuente */
+  margin-bottom: 8px;  /* Margen inferior */
+}
+
+/* logs-sistema-card-value: Estilos para el valor numérico dentro de cada cuadro (ej. "350 Registros") */
+.logs-sistema-card-value {
+  color: #343a40;      /* Color de texto gris oscuro */
+  font-size: 1.8rem;   /* Tamaño de fuente más grande */
+  font-weight: 600;    /* Grosor de fuente seminegrita */
+}
+
+/* --- Estilos para la sección de controles y tabla de logs --- */
+
+/* logs-section-card: Clase para el componente Card que contiene esta sección */
+/* Si tenías estilos específicos para .nomina-section-card en otro archivo Card.css, considera moverlos o duplicarlos a .logs-section-card */
+
+/* logs-controls: Contenedor de los elementos de control (solo botón de descargar) */
+.logs-controls {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+/* download-button: Estilos para el botón "Descargar Excel" */
+.download-button {
+  background-color: #8B4513;     /* Color marrón oscuro */
+  color: white;                  /* Texto blanco */
+  padding: 9px 18px;             /* Padding interno */
+  border: none;                  /* Sin borde */
+  border-radius: 4px;            /* Bordes redondeados */
+  cursor: pointer;               /* Cursor de puntero al pasar por encima */
+  font-size: 0.9rem;             /* Tamaño de fuente */
+  font-weight: 500;              /* Grosor de fuente */
+  transition: background-color 0.2s ease; /* Transición suave */
+  height: 38px;                  /* Altura fija */
+}
+
+.download-button:hover {
+  background-color: #6a350f; /* Tono más oscuro al pasar el ratón */
+}
+
+/* Estilos de la tabla */
+.table-container {
+  overflow-x: auto; /* Permite desplazamiento horizontal si la tabla es más ancha que su contenedor */
+}
+
+/* logs-table: Estilos para la tabla */
+.logs-table {
+  width: 100%;
+  border-collapse: collapse; /* Elimina el espacio entre las celdas */
+  min-width: 1200px;       /* Aumentado para hacer la tabla más grande */
+}
+
+.logs-table th,
+.logs-table td {
+  padding: 12px 18px;         /* Aumentado el padding para hacer las celdas más grandes */
+  text-align: left;           /* Alineación del texto a la izquierda */
+  border-bottom: 1px solid #e9ecef; /* Borde inferior de celda ligero */
+  white-space: nowrap;        /* Evita que el texto se rompa en varias líneas */
+}
+
+.logs-table thead th {
+  background-color: #8B4513; /* Fondo marrón oscuro, igual que el botón de Excel */
+  color: white;               /* Texto blanco */
+  font-weight: 500;
+  text-transform: none;
+  font-size: 0.9rem;
+  border-bottom: 1px solid #7a3e11; /* Borde inferior ligeramente más oscuro para el encabezado */
+}
+
+.logs-table tbody tr:nth-child(even) {
+  background-color: #f8f9fa; /* Color de fondo alterno para las filas pares (gris muy claro) */
+}
+
+.logs-table tbody tr:hover {
+  background-color: #e2e6ea; /* Resalta la fila al pasar el ratón con un gris claro */
+}
+
+.logs-table tbody td {
+  color: #495057;    /* Color de texto para el cuerpo de la tabla */
+  font-size: 0.85rem; /* Tamaño de fuente */
+}
+
+/* --- Media Queries para responsividad --- */
+
+/* Pantallas medianas (ej. tabletas grandes, laptops pequeñas) */
+@media (max-width: 992px) {
+  .logs-sistema-card {
+    max-width: calc(50% - 10px); /* Dos columnas para los cuadros superiores */
+    min-width: unset; /* Reinicia el min-width para que se ajuste */
+  }
+}
+
+/* Pantallas pequeñas (ej. tabletas en vertical, móviles grandes) */
+@media (max-width: 768px) {
+  .logs-sistema-cards-wrapper {
+    flex-direction: column; /* Apila los cuadros superiores verticalmente */
+    align-items: center;   /* Centra los cuadros apilados */
+    margin-bottom: 20px;   /* Ajuste de margen para pantallas pequeñas */
+  }
+  .logs-sistema-card {
+    width: 100%;          /* Ocupa todo el ancho disponible */
+    max-width: 100%;      /* Asegura que no tenga un max-width fijado */
+  }
+
+  .logs-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .download-button {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  .card, .logs-section-card {
+    padding: 15px; /* Menos padding en móviles para el Card de la tabla */
+  }
+}
+
+/* Pantallas muy pequeñas (ej. móviles) */
+@media (max-width: 480px) {
+  .logs-sistema-title {
+    font-size: 1.2rem;
+  }
+  .card-title { /* Estilo para el título "Listado de Logs" dentro del card */
+    font-size: 1.3rem;
+  }
+  .download-button {
+    padding: 7px 12px;
+    font-size: 0.8rem;
+  }
+}

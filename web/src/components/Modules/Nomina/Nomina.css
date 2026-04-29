@@ -1,0 +1,48 @@
+#modalNominaEmpleado .modal-body {
+    overflow-y: scroll;
+}
+
+#modalNominaEmpleado {
+    max-width: 95vw;
+}
+#modalNominaEmpleado .modal-title {
+    color: white;
+    margin-bottom: 0;
+    font-weight: 500;
+}
+
+#modalNominaEmpleado .modal-content {
+    max-height: 90vh;
+    /* width: 100%; */
+    margin: auto;
+    padding: 0;
+    max-width: 95vw;
+}
+
+.idStr:hover {
+    cursor: pointer;
+}
+
+.addNoteIcon {
+    opacity: 0;
+    transition: all ease 0.3s;
+}
+
+.numEmpleado:hover .addNoteIcon {
+    opacity: 1;
+}
+
+.addNoteIcon:hover {
+    cursor: pointer;
+}
+
+#ModalNotas .modal-content {
+    width: 60vw;
+}
+
+#ModalNotas .nota:hover span {
+    text-decoration: underline;
+}
+#ModalNotas .nota:hover {
+    cursor: pointer;
+}

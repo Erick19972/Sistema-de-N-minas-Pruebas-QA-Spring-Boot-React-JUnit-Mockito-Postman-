@@ -1,0 +1,110 @@
+server:
+  port: 8082
+  servlet:
+    context-path: /recursos_humanos
+  compression:
+    enabled: true
+    min-response-size: 1024
+    mime-types: application/json,application/ndjson,text/plain,application/xml,text/html
+
+spring:
+  datasource:
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+      idle-timeout: 60000
+      connection-timeout: 10000
+      leak-detection-threshold: 15000
+      max-lifetime: 1800000
+      keepalive-time: 120000
+      validation-timeout: 5000
+      connection-test-query: SELECT 1
+    url: jdbc:postgresql://74.208.224.82:5432/SIAPSEZ
+    username: siapsezDev
+    password: 7&]?S0r2lG8%
+  liquibase:
+    enabled: false
+    change-log: classpath:/db/changelog/db.changelog-master.yaml
+  jpa:
+    properties:
+      hibernate.dialect: org.hibernate.dialect.PostgreSQLDialect
+      hibernate.jdbc.lob.non_contextual_creation: true
+    hibernate:
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+    show-sql: true
+  jackson:
+    time-zone: America/Mexico_City
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          jwk-set-uri: https://authdev.seduzac.gob.mx/oauth2/jwks
+          issuer-uri: https://authdev.seduzac.gob.mx/oauth2/token
+#      client:
+#        provider:
+#          wso2:
+#            issuer-uri: https://id.zacatecas.gob.mx/oauth2/token
+#        registration:
+#          wso2:
+#            client-id: ${VITE_AUTH_CLIENT_ID}
+#            client-secret: ${VITE_AUTH_SECRET}
+#            authorization-grant-type: authorization_code
+#            scope: profile, message.read, groups
+#            redirect-uri: "{baseUrl}/login/oauth2/code/wso2"
+cors:
+  allowed-origins: "*"
+
+documentos:
+  ruta-base: /opt/SIAPSEZ/documentos/documentos_filiacion
+
+logging:
+  level:
+    root: INFO
+    org.springframework.boot.autoconfigure: INFO
+    org.springframework.web: INFO
+    org.hibernate.SQL: INFO
+    org.apache.catalina: INFO
+    com.zaxxer.hikari: INFO
+    org.springframework: INFO
+    org.hibernate: INFO
+    org.apache.coyote: INFO
+    org.apache.tomcat: INFO
+
+imagenes:
+  sistema:
+    ruta-base: /opt/SIAPSEZ/documentos/documentos_sistema
+
+url:
+  reportes-birt: http://localhost:8888/viewer/preview?__report=C:/dev/rh/api/reportes/
+  jwks: https://id.zacatecas.gob.mx/oauth2/jwks
+  servicio-firma: http://10.113.5.224:8088
+
+reportes:
+  ambiente: LOCAL
+
+# --- Artemis / HikVision ---
+hik:
+  api:
+    base-url: "https://10.117.75.11"
+    person-info-path: "/artemis/api/resource/v1/person/personId/personInfo"
+    attendance-path: "/artemis/api/attendance/v1/report"
+
+    # Credenciales AK/SK
+    app-key: "${HIK_API_APP_KEY:29472877}"
+    app-secret: "${HIK_API_APP_SECRET:EGJpMtipw9OuETt5aL6M}"
+
+    # Cabeceras base
+    accept: "*/*"
+    content-type: "application/json"
+    signature-headers: "x-ca-key"
+
+    # Timeouts y SSL
+    connect-timeout-ms: 5000
+    read-timeout-ms: 15000
+    insecure-ssl: true
+
+firma:
+  api:
+    token: eyJ4NXQiOiJNakF5TWpRek5UVXlOVE5tWldJM05HWmhZV0ZrTlRRMU9HUXdPVGhtTlRSak5UUTJaVFpoWXpVM01UZGhPRGxtWlRRMk1qY3dPVFpqTURFNVpHWmlOQSIsImtpZCI6Ik1qQXlNalF6TlRVeU5UTm1aV0kzTkdaaFlXRmtOVFExT0dRd09UaG1OVFJqTlRRMlpUWmhZelUzTVRkaE9EbG1aVFEyTWpjd09UWmpNREU1WkdaaU5BX1JTMjU2IiwiYWxnIjoiUlMyNTYifQ.eyJhdF9oYXNoIjoiT0JVQVllOW5VQnJRQ3BtaDBRQkZNUSIsImF1ZCI6IlFMWjNWX3lWNnlKZUFuYndpVWZuMmt6QTZkZ2EiLCJzdWIiOiI4OGIzZTM1NC1lMjc3LTQ1ZjUtYTgyOC1lYWE0MGNjYTE3ZTkiLCJuYmYiOjE3NTg5MTMyMzQsImF6cCI6IlFMWjNWX3lWNnlKZUFuYndpVWZuMmt6QTZkZ2EiLCJhbXIiOlsicGFzc3dvcmQiXSwiaXNzIjoiaHR0cHM6XC9cL2lkLnphY2F0ZWNhcy5nb2IubXhcL29hdXRoMlwvdG9rZW4iLCJleHAiOjE3OTA0NzA4MzQsImlhdCI6MTc1ODkxMzIzNCwianRpIjoiMzdkNjNlY2ItYjBjMi00ZWU2LWE1ZWItMWFkMmI3M2MwYmI2In0.VFDfynG1sErbK-4psEeB5Cg_qP6sXDVa75OVzlBO31ycux8_MAq_vMAi1Y5vbkmkThmYp7nTrmEW_lRKLyh7H-w3PJpFEtBVYgq_yRDr9g0DRkH34w0kRz6v-BFl1xB-2xg-TsRjsR2RfvcIymGBRvHHSgy7W9K90Ia3jGN94PhaQGxA33-pA8H45TLOAzhnbjtZY6d2dc_mOOGFrmuoxq1ETfp00QH6pWtYxyzr1j1b3kn-SBLEOU_JjXvub0fA3bWKVHgupg8zIXNdblkMdbWc7C7lOrfErn0BOFFWb1CydwzNorjlT6StL4t4q1Np_CVKbhBKdw_18ZHnXN2g
+    

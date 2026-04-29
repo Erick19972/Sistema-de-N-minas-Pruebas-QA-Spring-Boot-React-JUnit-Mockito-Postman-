@@ -1,0 +1,38 @@
+/* Align TablePagination to the left */
+.MuiTablePagination-spacer {
+  flex: none !important;
+}
+
+/* Optional: Ensure the toolbar (containing pagination controls) aligns left */
+.MuiTablePagination-toolbar {
+  justify-content: flex-start;
+}
+
+.MuiTablePagination-root p {
+  margin: 0;
+}
+
+.MuiTablePagination-root {
+  margin: 1rem 0;
+  overflow-y: hidden !important;
+}
+.MuiTablePagination-root .MuiToolbar-gutters {
+  padding-left: 0.5rem !important;
+}
+
+.MuiTablePagination-root button {
+  transition: all ease 0.3s;
+  background-color: initial !important;
+  color: initial !important;
+  box-shadow: none !important;
+  /* padding: 0; */
+}
+
+.MuiTablePagination-root button:hover {
+  transform: scale(1.3) !important;
+  /* background-color: gray !important; */
+}
+
+.MuiTablePagination-root button:disabled {
+  opacity: 0.4;
+}

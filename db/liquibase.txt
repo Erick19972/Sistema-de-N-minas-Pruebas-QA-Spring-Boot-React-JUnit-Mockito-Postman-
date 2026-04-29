@@ -1,0 +1,2 @@
+liquibase update --changeLogFile=db-changelog.xml --url=jdbc:postgresql://localhost:5432/rh --username=postgres --password=postgres --driver=org.postgresql.Driver
+

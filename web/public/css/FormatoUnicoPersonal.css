@@ -1,0 +1,54 @@
+* {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif !important;
+    -webkit-font-smoothing: antialiased;
+    line-height: normal;
+}
+
+.carta {
+    width: 8.5in !important;
+    height: 11in !important;
+    padding: 0.1in;
+    border: 1px solid black !important;
+    box-sizing: border-box;
+    font-size: 12px !important;
+}
+
+.carta h2{
+    font-size: 1.5em !important;
+}
+
+.carta h3, h4{
+    font-size: 12px !important;
+}
+
+.bordered table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 0.5rem;
+    font-size: 12px;
+}
+
+.bordered th,
+td {
+    border: 1px solid #000 !important;
+    padding: 4px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.bordered th {
+    background-color: #f2f2f2;
+}
+
+.signatures {
+    display: flex;
+    justify-content: space-between;
+}
+
+.signatures table{
+    width: 30%;
+}
+
+.w-30 {
+    width: 33% !important;
+}

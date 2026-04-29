@@ -1,0 +1,100 @@
+.container-custom-form {
+  animation: fade-right 0.4s;
+}
+
+.form-custom p {
+  margin: 0 !important;
+}
+
+.input-error {
+  border: 0.5px solid red !important;
+}
+
+.error-text {
+  color: red;
+}
+
+.text-area {
+  border-radius: 10px;
+  padding: 15px;
+  border: solid 0.5px #A6A6A6;
+}
+
+.custom-select-container {
+  position: relative;
+  width: 100%;
+}
+
+.custom-select-container select {
+  appearance: none;
+  /* Quita el estilo nativo del select */
+  width: 100%;
+  padding-right: 2rem;
+  /* Espacio para el ícono */
+}
+
+.select-icon {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  /* No permite interacción con el ícono */
+  color: #555;
+}
+
+.radio-input {
+  height: 20px !important;
+}
+
+.text-divider {
+  color: #000000;
+  margin-top: 15px;
+}
+
+.question-label-divider {
+  margin-bottom: 10px;
+}
+
+.hr-divider {
+  opacity: 0.6;
+  margin: 0 0 20px 0;
+  border-top-color: #000000;
+}
+
+.custom-suggestion-list {
+  position: absolute;
+  top: calc(60% + 1px);  /* Separación mínima elegante */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1050;
+
+  background-color: #1e1e1e;
+  border: 1px solid #5a2320;
+  border-radius: 6px;
+  max-height: 180px;
+  overflow-y: auto;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  padding: 0;
+
+  width: 220px;
+  min-width: 100px;
+  max-width: 100%;
+}
+
+.custom-suggestion-item {
+  padding: 8px 12px;
+  height: 36px;
+  line-height: 1.2;
+  cursor: pointer;
+  color: #ffffff;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #333;
+}
+
+.custom-suggestion-item:hover {
+  background-color: #333;
+}

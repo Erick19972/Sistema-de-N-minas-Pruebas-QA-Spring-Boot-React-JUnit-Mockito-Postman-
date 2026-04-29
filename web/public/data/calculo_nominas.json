@@ -1,0 +1,466 @@
+{
+    "titulos": [
+        {
+            "tipoConcepto": "PERCEPCION",
+            "claveEstatal": "01",
+            "descripcion": "SUELDO BASE"
+        },
+        {
+            "tipoConcepto": "PERCEPCION",
+            "claveEstatal": "05",
+            "descripcion": "BENEFICIO DE SUPERVIVENCIA DE SEGURIDAD SOCIAL"
+        },
+        {
+            "tipoConcepto": "PERCEPCION",
+            "claveEstatal": "09",
+            "descripcion": "DIFERENCIAS ASIGNACIÓN DOCENTE GENÉRICA"
+        },
+        {
+            "tipoConcepto": "PERCEPCION",
+            "claveEstatal": "10",
+            "descripcion": "MATERIAL DIDÁCTICO"
+        },
+        {
+            "tipoConcepto": "PERCEPCION",
+            "claveEstatal": "13",
+            "descripcion": "AYUDA DE DESPENSA"
+        },
+        {
+            "tipoConcepto": "PERCEPCION",
+            "claveEstatal": "17",
+            "descripcion": "PREVISIÓN SOCIAL MULTIPLE"
+        },
+        {
+            "tipoConcepto": "PERCEPCION",
+            "claveEstatal": "1E",
+            "descripcion": "AJUSTE PARA MEDIDA DEL BIENESTAR"
+        },
+        {
+            "tipoConcepto": "PERCEPCION",
+            "claveEstatal": "2X",
+            "descripcion": "COMPENSACIÓN GARANTIZADA"
+        },
+        {
+            "tipoConcepto": "PERCEPCION",
+            "claveEstatal": "30",
+            "descripcion": "COMPENSACIÓN PROVISIONAL COMPACTABLE"
+        },
+        {
+            "tipoConcepto": "PERCEPCION",
+            "claveEstatal": "31",
+            "descripcion": "AYUDA POR SERVICIOS"
+        },
+        {
+            "tipoConcepto": "PERCEPCION",
+            "claveEstatal": "3S",
+            "descripcion": "EQUIPARACIÓN DE LA ASIGNACIÓN DOCENTE GENÉRICA, PLAZAS SIN CARRERA MAGISTERIAL"
+        },
+        {
+            "tipoConcepto": "PERCEPCION",
+            "claveEstatal": "3U",
+            "descripcion": "PREST. DE EDUCACION BASICA Y SUPERIOR"
+        },
+        {
+            "tipoConcepto": "PERCEPCION",
+            "claveEstatal": "40",
+            "descripcion": "COMPENSACIÓN TEMPORAL COMPACTABLE"
+        },
+        {
+            "tipoConcepto": "PERCEPCION",
+            "claveEstatal": "46",
+            "descripcion": "ASIGNACIÓN APOYO DOCENCIA"
+        },
+        {
+            "tipoConcepto": "DEDUCCION",
+            "claveEstatal": "50",
+            "descripcion": "ISR"
+        },
+        {
+            "tipoConcepto": "DEDUCCION",
+            "claveEstatal": "52",
+            "descripcion": "CUOTAS SINDICALES"
+        },
+        {
+            "tipoConcepto": "DEDUCCION",
+            "claveEstatal": "63",
+            "descripcion": "CUOTA ISSSTE ZAC"
+        }
+    ],
+    "empleados": [
+        {
+            "empleadoId": 79,
+            "plazaId": 4,
+            "numeroEmpleado": "9244.0",
+            "claveCct": "32EDI0003Z",
+            "rfc": "RARG731113LF4",
+            "nombre": "MARIA GUADALUPE",
+            "primerApellido": "RAMOS",
+            "segundoApellido": "RODRIGUEZ",
+            "email": null,
+            "telefono": null,
+            "nss": null,
+            "curp": "RARG731113MZSMDD08",
+            "descPuesto": "2ASIS DE SERV",
+            "descClaveFederal": "S01807",
+            "descCategoria": "CF",
+            "totalPercepciones": 8070.51,
+            "totalDeducciones": 1616.98,
+            "totalNeto": 6453.53,
+            "fechaHoraRegistro": "2025-07-09T11:05:09.078296",
+            "conceptos": [
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "01",
+                    "descripcion": "SUELDO BASE",
+                    "monto": 3954.43
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "05",
+                    "descripcion": "BENEFICIO DE SUPERVIVENCIA DE SEGURIDAD SOCIAL",
+                    "monto": 551.39
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "09",
+                    "descripcion": "DIFERENCIAS ASIGNACIÓN DOCENTE GENÉRICA",
+                    "monto": 0.0
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "10",
+                    "descripcion": "MATERIAL DIDÁCTICO",
+                    "monto": 0.0
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "13",
+                    "descripcion": "AYUDA DE DESPENSA",
+                    "monto": 108.67
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "17",
+                    "descripcion": "PREVISIÓN SOCIAL MULTIPLE",
+                    "monto": 118.63
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "1E",
+                    "descripcion": "AJUSTE PARA MEDIDA DEL BIENESTAR",
+                    "monto": 1524.58
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "2X",
+                    "descripcion": "COMPENSACIÓN GARANTIZADA",
+                    "monto": 434.18
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "30",
+                    "descripcion": "COMPENSACIÓN PROVISIONAL COMPACTABLE",
+                    "monto": 0.0
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "31",
+                    "descripcion": "AYUDA POR SERVICIOS",
+                    "monto": 217.45
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "3S",
+                    "descripcion": "EQUIPARACIÓN DE LA ASIGNACIÓN DOCENTE GENÉRICA, PLAZAS SIN CARRERA MAGISTERIAL",
+                    "monto": 0.0
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "3U",
+                    "descripcion": "PREST. DE EDUCACION BASICA Y SUPERIOR",
+                    "monto": 45.13
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "40",
+                    "descripcion": "COMPENSACIÓN TEMPORAL COMPACTABLE",
+                    "monto": 530.68
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "46",
+                    "descripcion": "ASIGNACIÓN APOYO DOCENCIA",
+                    "monto": 585.37
+                },
+                {
+                    "tipoConcepto": "DEDUCCION",
+                    "claveEstatal": "50",
+                    "descripcion": "ISR",
+                    "monto": 779.82
+                },
+                {
+                    "tipoConcepto": "DEDUCCION",
+                    "claveEstatal": "52",
+                    "descripcion": "CUOTAS SINDICALES",
+                    "monto": 75.19
+                },
+                {
+                    "tipoConcepto": "DEDUCCION",
+                    "claveEstatal": "63",
+                    "descripcion": "CUOTA ISSSTE ZAC",
+                    "monto": 761.97
+                }
+            ]
+        },
+        {
+            "empleadoId": 92,
+            "plazaId": 6,
+            "numeroEmpleado": "453654.0",
+            "claveCct": "32EPR0007H",
+            "rfc": "LOMS880216M48",
+            "nombre": "SONIA",
+            "primerApellido": "LOPEZ",
+            "segundoApellido": "MACIAS",
+            "email": null,
+            "telefono": null,
+            "nss": null,
+            "curp": "LOMS880216MZSPCN09",
+            "descPuesto": "2MAESTRO Y EDUC",
+            "descClaveFederal": "E0281",
+            "descCategoria": "TBT1",
+            "totalPercepciones": 8363.06,
+            "totalDeducciones": 2055.5,
+            "totalNeto": 6307.56,
+            "fechaHoraRegistro": "2025-07-09T11:05:09.131368",
+            "conceptos": [
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "01",
+                    "descripcion": "SUELDO BASE",
+                    "monto": 4816.8
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "05",
+                    "descripcion": "BENEFICIO DE SUPERVIVENCIA DE SEGURIDAD SOCIAL",
+                    "monto": 663.74
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "09",
+                    "descripcion": "DIFERENCIAS ASIGNACIÓN DOCENTE GENÉRICA",
+                    "monto": 204.91
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "10",
+                    "descripcion": "MATERIAL DIDÁCTICO",
+                    "monto": 297.91
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "13",
+                    "descripcion": "AYUDA DE DESPENSA",
+                    "monto": 185.85
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "17",
+                    "descripcion": "PREVISIÓN SOCIAL MULTIPLE",
+                    "monto": 127.25
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "1E",
+                    "descripcion": "AJUSTE PARA MEDIDA DEL BIENESTAR",
+                    "monto": 0.0
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "2X",
+                    "descripcion": "COMPENSACIÓN GARANTIZADA",
+                    "monto": 0.0
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "30",
+                    "descripcion": "COMPENSACIÓN PROVISIONAL COMPACTABLE",
+                    "monto": 1914.6
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "31",
+                    "descripcion": "AYUDA POR SERVICIOS",
+                    "monto": 0.0
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "3S",
+                    "descripcion": "EQUIPARACIÓN DE LA ASIGNACIÓN DOCENTE GENÉRICA, PLAZAS SIN CARRERA MAGISTERIAL",
+                    "monto": 31.91
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "3U",
+                    "descripcion": "PREST. DE EDUCACION BASICA Y SUPERIOR",
+                    "monto": 120.09
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "40",
+                    "descripcion": "COMPENSACIÓN TEMPORAL COMPACTABLE",
+                    "monto": 0.0
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "46",
+                    "descripcion": "ASIGNACIÓN APOYO DOCENCIA",
+                    "monto": 0.0
+                },
+                {
+                    "tipoConcepto": "DEDUCCION",
+                    "claveEstatal": "50",
+                    "descripcion": "ISR",
+                    "monto": 812.11
+                },
+                {
+                    "tipoConcepto": "DEDUCCION",
+                    "claveEstatal": "52",
+                    "descripcion": "CUOTAS SINDICALES",
+                    "monto": 76.99
+                },
+                {
+                    "tipoConcepto": "DEDUCCION",
+                    "claveEstatal": "63",
+                    "descripcion": "CUOTA ISSSTE ZAC",
+                    "monto": 1166.4
+                }
+            ]
+        },
+        {
+            "empleadoId": 89,
+            "plazaId": 5,
+            "numeroEmpleado": "11546.0",
+            "claveCct": "32EES0065R",
+            "rfc": "LOGC700609AHA",
+            "nombre": "MARIA DEL CARMEN",
+            "primerApellido": "LOPEZ",
+            "segundoApellido": "GARCIA",
+            "email": null,
+            "telefono": null,
+            "nss": null,
+            "curp": "LOGC700609MZSPRR08",
+            "descPuesto": "2MAESTRO 31",
+            "descClaveFederal": "E0363",
+            "descCategoria": "SEF1",
+            "totalPercepciones": 12494.47,
+            "totalDeducciones": 3462.23,
+            "totalNeto": 9032.24,
+            "fechaHoraRegistro": "2025-07-09T11:05:09.164895",
+            "conceptos": [
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "01",
+                    "descripcion": "SUELDO BASE",
+                    "monto": 7570.22
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "05",
+                    "descripcion": "BENEFICIO DE SUPERVIVENCIA DE SEGURIDAD SOCIAL",
+                    "monto": 1040.75
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "09",
+                    "descripcion": "DIFERENCIAS ASIGNACIÓN DOCENTE GENÉRICA",
+                    "monto": 256.35
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "10",
+                    "descripcion": "MATERIAL DIDÁCTICO",
+                    "monto": 352.23
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "13",
+                    "descripcion": "AYUDA DE DESPENSA",
+                    "monto": 220.8
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "17",
+                    "descripcion": "PREVISIÓN SOCIAL MULTIPLE",
+                    "monto": 158.1
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "1E",
+                    "descripcion": "AJUSTE PARA MEDIDA DEL BIENESTAR",
+                    "monto": 0.0
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "2X",
+                    "descripcion": "COMPENSACIÓN GARANTIZADA",
+                    "monto": 0.0
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "30",
+                    "descripcion": "COMPENSACIÓN PROVISIONAL COMPACTABLE",
+                    "monto": 2652.05
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "31",
+                    "descripcion": "AYUDA POR SERVICIOS",
+                    "monto": 0.0
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "3S",
+                    "descripcion": "EQUIPARACIÓN DE LA ASIGNACIÓN DOCENTE GENÉRICA, PLAZAS SIN CARRERA MAGISTERIAL",
+                    "monto": 50.29
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "3U",
+                    "descripcion": "PREST. DE EDUCACION BASICA Y SUPERIOR",
+                    "monto": 193.68
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "40",
+                    "descripcion": "COMPENSACIÓN TEMPORAL COMPACTABLE",
+                    "monto": 0.0
+                },
+                {
+                    "tipoConcepto": "PERCEPCION",
+                    "claveEstatal": "46",
+                    "descripcion": "ASIGNACIÓN APOYO DOCENCIA",
+                    "monto": 0.0
+                },
+                {
+                    "tipoConcepto": "DEDUCCION",
+                    "claveEstatal": "50",
+                    "descripcion": "ISR",
+                    "monto": 1612.52
+                },
+                {
+                    "tipoConcepto": "DEDUCCION",
+                    "claveEstatal": "52",
+                    "descripcion": "CUOTAS SINDICALES",
+                    "monto": 114.54
+                },
+                {
+                    "tipoConcepto": "DEDUCCION",
+                    "claveEstatal": "63",
+                    "descripcion": "CUOTA ISSSTE ZAC",
+                    "monto": 1735.17
+                }
+            ]
+        }
+    ]
+}

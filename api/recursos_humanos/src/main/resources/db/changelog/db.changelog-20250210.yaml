@@ -1,0 +1,164 @@
+databaseChangeLog:
+  # ChangeSet para la tabla historial_laboral
+  - changeSet:
+      id: 2025021001
+      author: Janeth Diaz
+      changes:
+        # Creación de la tabla historial_laboral para almacenar registros laborales de los empleados.
+        - createTable:
+            tableName: historial_laboral
+            columns:
+              - column:
+                  name: id
+                  type: INTEGER
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: id_empleado
+                  type: INTEGER
+                  constraints:
+                    nullable: false
+              - column:
+                  name: puesto
+                  type: CHARACTER VARYING(150)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: fecha_inicio
+                  type: DATE
+                  constraints:
+                    nullable: false
+              - column:
+                  name: fecha_fin
+                  type: DATE
+
+        # Creación de una secuencia para la generación automática de valores en la columna id.
+        - createSequence:
+            sequenceName: historial_laboral_id_seq
+            startValue: 1
+            incrementBy: 1
+
+        # Asigna la secuencia como valor predeterminado para la columna id.
+        - sql:
+            sql: "ALTER TABLE historial_laboral ALTER COLUMN id SET DEFAULT nextval('historial_laboral_id_seq');"
+
+        - addForeignKeyConstraint:
+            constraintName: fk_historial_empleado
+            baseTableName: historial_laboral
+            baseColumnNames: id_empleado
+            referencedTableName: empleado
+            referencedColumnNames: id_numero_empleado
+            onDelete: NO ACTION
+            onUpdate: NO ACTION
+
+  # ChangeSet para la tabla cambio_adscripcion
+  - changeSet:
+      id: 2025021002
+      author: Janeth Diaz
+      changes:
+        # Creación de la tabla cambio_adscripcion para registrar cambios de adscripción de empleados.
+        - createTable:
+            tableName: cambio_adscripcion
+            columns:
+              - column:
+                  name: id
+                  type: INTEGER
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: id_empleado
+                  type: INTEGER
+                  constraints:
+                    nullable: false
+              - column:
+                  name: nueva_adscripcion
+                  type: CHARACTER VARYING(150)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: motivo
+                  type: TEXT
+                  constraints:
+                    nullable: false
+              - column:
+                  name: fecha_cambio
+                  type: DATE
+                  constraints:
+                    nullable: false
+
+        # Creación de una secuencia para la columna id.
+        - createSequence:
+            sequenceName: cambio_adscripcion_id_seq
+            startValue: 1
+            incrementBy: 1
+
+        # Asigna la secuencia como valor predeterminado para la columna id.
+        - sql:
+            sql: "ALTER TABLE cambio_adscripcion ALTER COLUMN id SET DEFAULT nextval('cambio_adscripcion_id_seq');"
+
+        - addForeignKeyConstraint:
+            constraintName: fk_cambio_adscripcion_empleado
+            baseTableName: cambio_adscripcion
+            baseColumnNames: id_empleado
+            referencedTableName: empleado
+            referencedColumnNames: id_numero_empleado
+            onDelete: NO ACTION
+            onUpdate: NO ACTION
+
+  # ChangeSet para la tabla ajuste_salarial
+  - changeSet:
+      id: 2025021003
+      author: Janeth Diaz
+      changes:
+        # Creación de la tabla ajuste_salarial para registrar aumentos o reducciones salariales de empleados.
+        - createTable:
+            tableName: ajuste_salarial
+            columns:
+              - column:
+                  name: id
+                  type: INTEGER
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: id_empleado
+                  type: INTEGER
+                  constraints:
+                    nullable: false
+              - column:
+                  name: salario_anterior
+                  type: DECIMAL(10,2)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: salario_nuevo
+                  type: DECIMAL(10,2)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: fecha_ajuste
+                  type: DATE
+                  constraints:
+                    nullable: false
+
+        # Creación de una secuencia para la columna id.
+        - createSequence:
+            sequenceName: ajuste_salarial_id_seq
+            startValue: 1
+            incrementBy: 1
+
+        # Asigna la secuencia como valor predeterminado para la columna id.
+        - sql:
+            sql: "ALTER TABLE ajuste_salarial ALTER COLUMN id SET DEFAULT nextval('ajuste_salarial_id_seq');"
+
+        # Creación de la clave foránea para relacionar ajuste_salarial con la tabla empleado.
+        - addForeignKeyConstraint:
+            constraintName: fk_ajuste_salarial_empleado
+            baseTableName: ajuste_salarial
+            baseColumnNames: id_empleado
+            referencedTableName: empleado
+            referencedColumnNames: id_numero_empleado
+            onDelete: NO ACTION
+            onUpdate: NO ACTION

@@ -1,0 +1,80 @@
+#MotorSIAPSEZ {
+    min-height: 78vh !important;
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+    width: 100%;
+}
+
+#MotorContainer {
+    width: 100%;
+    height: 100%;
+}
+
+.menuNewItem {
+    /* border: 3px solid transparent; */
+    transition: all 0.3s ease;
+}
+
+.menuNewItem .contenedor {
+    padding-left: 1.3rem;
+    display: flex;
+    align-items: center;
+    /* background: #4f100c; */
+    padding-top: 1.2em;
+    padding-bottom: 1.2rem;
+    height: 100%;
+    transition: all 0.3s ease;
+    /* border: 7px solid #70190e; */
+    /* box-shadow: inset -3px -3px 10px rgba(255, 255, 255, 0.3); */
+}
+
+.menuNewItem p {
+    color: white;
+    margin: 0;
+    font-weight: 300;
+    transition: all 0.3s ease;
+}
+
+.menuNewItem:hover p {
+    /* font-weight: 500; */
+    /* text-decoration: underline; */
+    /* border-bottom: 1px solid white; */
+}
+
+.menuNewItem:hover {
+    transform: scale(1.055);
+    box-shadow: 0px 3px 12px 2px rgba(0, 0, 0, 0.35);
+}
+
+.menuPrincipal .menuNewItem .black-curtain {
+    background: #0000008a;
+}
+
+.menuPrincipal .menuNewItem .fade-bg {
+    transition: all ease 0.3s;
+}
+
+.menuPrincipal .menuNewItem .contenedor {
+    transition: all ease 0.3s;
+}
+
+.menuPrincipal .menuNewItem:hover > .fade-bg {
+    opacity: 0 !important;
+}
+
+/* .menuNewItem:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+    background-color: #801b0e;
+}
+
+.menuNewItem:first-child {
+    background-size: cover;
+    background-position: center;
+}
+
+.menuNewItem:first-child:hover {
+    background: url("slider/bg-login.jpg");
+    background-size: cover;
+    background-position: center;
+} */

@@ -1,0 +1,11 @@
+.editor-trigger {
+  cursor: pointer;
+  border: 1px dashed #ccc;
+  padding: 10px;
+  border-radius: 5px;
+  transition: background-color 0.2s;
+}
+
+.editor-trigger:hover {
+  background-color: #f8f9fa;
+}

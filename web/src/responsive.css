@@ -1,0 +1,120 @@
+/****************************/
+/* Small Desktop breakpoint */
+/****************************/
+@media (max-width: 1080px) { 
+  #NavBar {
+    height: 8vh;
+  }
+
+  #GridMenuContainer {
+    grid-template-columns: repeat(3, 1fr);
+  }  
+  
+  #menuPortalEmpleado {
+    grid-template-columns: repeat(2, 1fr);
+  }  
+
+  #BannerLateral {
+    display: none;
+  }
+
+  #PortalEmpleado .content {
+    width: 100%;
+  }
+
+  .defaultMenuGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  #Footer {
+    height: 24vh;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+}
+
+/*********************/
+/* Tablet breakpoint */
+/*********************/
+@media (max-width: 700px) { /* Tablet breakpoint */
+  #GridMenuContainer {
+    grid-template-columns: repeat(2, 1fr);
+  }  
+
+  .defaultMenuGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* #Custom-Divider {
+    display: none !important;
+  } */
+
+  #Footer {
+    height: auto;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  #Footer .custom-container {
+    flex-direction: column-reverse;
+  }
+
+  #GoTo {
+    flex-direction: column-reverse;
+    width: 100%;
+  }
+
+  #GoTo #LogoDesktop {
+    /* border-right: none; */
+    display: none;
+  }
+  
+  #GoTo a {
+    text-align: center;
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+    margin-bottom: 1.5rem !important;
+  }
+
+  #GoTo #LogoMobile {
+    display: block !important;
+  }
+
+  #Directorio {
+    width: 100%;
+    align-items: center !important;
+    margin-bottom: 1rem;
+  }
+}
+
+/*********************/
+/* Mobile breakpoint */
+/*********************/
+@media (max-width: 432px) { /* Mobile breakpoint */
+  #NavbarNombre {
+    display: none;
+  }
+  #GridMenuContainer {
+    grid-template-columns: repeat(1, 1fr);
+  }  
+
+  .defaultMenuGrid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  #menuPortalEmpleado {
+    grid-template-columns: repeat(1, 1fr);
+  } 
+}
+/**********************/
+/* Height responsive  */
+/**********************/
+@media (max-height: 500px) { /* Mobile breakpoint */
+  #NavBar {
+    height: 14vh;
+  }
+
+  #Footer {
+    height: 35vh;
+  }
+}

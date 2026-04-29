@@ -1,0 +1,76 @@
+#TableContainer {
+    /* background-color: red; */
+}
+
+#TableContainer td,
+#TableContainer th {
+    font-size: 0.9rem;
+}
+
+#TableContainer td {
+    vertical-align: middle;
+    font-size: 0.9rem;
+    font-weight: 400;
+    padding-top: 0.7rem;
+    padding-bottom: 0.7rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+#TableContainer th {
+    vertical-align: middle;
+    text-align: left;
+    font-size: 0.85rem;
+    font-weight: 400;
+
+    padding-top: 0.8rem;
+    padding-bottom: 0.8rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+/* Table heads separators */
+#TableContainer th {
+    position: relative;
+}
+
+#TableContainer th:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 35%;
+    height: 30%;
+    width: 1.7px;
+    background: rgba(221, 221, 221, 0.35);
+}
+
+/* Table radius corners */
+#TableContainer th:first-child {
+    border-top-left-radius: 0.5rem;
+}
+
+#TableContainer th:last-child {
+    border-top-right-radius: 0.5rem;
+}
+
+#TableContainer tr:last-child td:first-child {
+    border-bottom-left-radius: 0.5rem;
+}
+
+#TableContainer tr:last-child td:last-child {
+    border-bottom-right-radius: 0.5rem;
+}
+
+/* Table side borders */
+#TableContainer td:first-child {
+    border-left: 1px solid #ddd;
+}
+
+#TableContainer td:last-child {
+    border-right: 1px solid #ddd;
+}
+
+/* Table bottom border */
+#TableContainer tr:last-child td {
+    border-bottom: 1px solid #ddd;
+}

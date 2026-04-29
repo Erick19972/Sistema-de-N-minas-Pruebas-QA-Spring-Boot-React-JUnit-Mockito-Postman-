@@ -1,0 +1,7 @@
+[
+    { "title": "admin", "permisos": ["lectura", "actualizacion", "sistema"] },
+    { "title": "director", "permisos": ["lectura", "actualizacion"] },
+    { "title": "supervisor", "permisos": ["lectura", "actualizacion"] },
+    { "title": "maestro", "permisos": ["lectura"] },
+    { "title": "pae", "permisos": ["lectura"] }
+]

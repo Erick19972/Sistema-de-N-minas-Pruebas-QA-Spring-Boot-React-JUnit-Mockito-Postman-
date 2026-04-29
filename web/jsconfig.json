@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".", // Esto le dice al compilador que el directorio base es la raíz del proyecto.
+    "paths": {
+      "@modulesComponents/*": ["src/components/Modules/*"], // Alias para components
+      "@utilitiesComponents/*": ["src/components/utilities/*"], // Alias para components
+      "@assets/*": ["src/assets/*"], // Alias para assets
+      "@utils/*": ["src/utils/*"], // Alias para assets
+      "@services/*": ["src/services/*"], // Alias para servicios
+      "@common/*": ["src/components/common/*"], // Alias para common
+      "@hooks/*": ["src/hooks/*"], // Alias para hooks
+    }
+  },
+  "include": [
+    "src/**/*" // Asegúrate de incluir los archivos en src
+  ]
+}

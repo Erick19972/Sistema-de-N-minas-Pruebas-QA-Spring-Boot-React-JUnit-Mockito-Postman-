@@ -1,0 +1,99 @@
+
+.sp-side-steps{
+  flex: 0 0 calc(20% - 5px);
+}
+
+.sp-side-form{
+  flex: 0 0 calc(80% - 5px);
+}
+
+.MuiBox-root .sp-side-steps ul{
+  padding: 0;
+  border: solid 0.5px #A6A6A6;
+  border-radius: 16px;
+}
+
+.MuiBox-root .sp-side-steps ul li.sp-li-item {
+  list-style: none;
+  border-bottom: solid 0.5px #A6A6A6;
+  padding: 10px;
+  height: 55px;
+}
+
+.MuiBox-root .sp-side-steps ul li.sp-li-item:last-child{
+  border-bottom: none;
+}
+
+.sp-li-icon{
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: #202020;
+  color: white;
+  text-align: center;
+  margin-right: 15px;
+}
+
+.sp-li-text{
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.MuiBox-root label{
+  color: #595959;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.MuiBox-root label span{
+  color: red;
+}
+
+.MuiBox-root input, 
+.MuiBox-root select{
+    height: 56px;
+    border-radius: 10px;
+    border: solid 0.5px #A6A6A6;
+    color: #595959;
+    padding: 15px;
+    background-color: white !important;
+}
+
+.flecha-select{
+  width: 100%;
+  position: relative;
+  display: inline-block;
+}
+
+.arrow-icon {
+  position: absolute;
+  font-size: 32px !important;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: #595959;
+}
+
+.modal-body{
+  overflow-y: auto;
+  height: 81%;
+}
+
+@media (max-width: 1920px) {
+  .modal-body{
+    height: 89%;
+  }
+}
+
+@media (max-width: 1600px) {
+  .modal-body{
+    height: 84%;
+  }
+}
+
+@media (max-width: 1366px) {
+  .modal-body{
+    height: 81%;
+  }
+}

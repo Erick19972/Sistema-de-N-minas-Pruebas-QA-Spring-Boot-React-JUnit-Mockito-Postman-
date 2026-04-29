@@ -1,0 +1,66 @@
+
+.modalTitle {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.modalDate {
+  font-size: 14px;
+  text-align: right;
+}
+
+.modalPresente {
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.modalText {
+  font-size: 14px;
+  text-align: justify;
+  margin: 10px 0;
+}
+
+.modalBoldText {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.modalInfo {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.modalTableContainer {
+  border: 1px solid black;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.modalTable {
+  width: 100%;
+}
+
+.modalSignature {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.modalFooter {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.modalIcon {
+  width: 20px;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.logo {
+  width: 45%;
+}
+

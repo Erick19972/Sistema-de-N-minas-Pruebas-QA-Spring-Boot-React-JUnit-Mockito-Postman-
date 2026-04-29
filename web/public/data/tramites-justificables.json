@@ -1,0 +1,194 @@
+[
+    {
+        "value": "pase-de-entrada",
+        "label": "Pase de entrada",
+        "hora": true,
+        "dias": false
+    },
+    {
+        "value": "pase-de-salida",
+        "label": "Pase de salida",
+        "hora": true,
+        "dias": false
+    },
+    {
+        "value": "permiso-por-evento",
+        "label": "Permiso por evento",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "comision-por-servicio",
+        "label": "Comision por servicio",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "consulta-medica",
+        "label": "Consulta medica",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "cuidados-maternales",
+        "label": "Cuidados maternales",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "lactancia",
+        "label": "Lactancia",
+        "hora": true,
+        "dias": false
+    },
+    {
+        "value": "licencia-medica",
+        "label": "Licencia medica",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "incapacidad-por-gravidez",
+        "label": "Incapacidad por gravidez",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "incapacidad-medica",
+        "label": "Incapacidad medica",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "licencia-sin-goce-de-sueldo",
+        "label": "Licencia sin goce de sueldo",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "permiso-economico",
+        "label": "Permiso economico",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "permiso-matrimonial",
+        "label": "Permiso matrimonial",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "permiso-por-defuncion",
+        "label": "Permiso por defuncion",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "beca-comision",
+        "label": "Beca comision",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "dia-inhabil",
+        "label": "Dia inhabíl",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "toma-de-edificio",
+        "label": "Toma de edificio",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "contingencia-ambiental",
+        "label": "Contingencia ambiental",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "evento-institucional",
+        "label": "Evento institucional",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "vacaciones",
+        "label": "Vacaciones",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "receso-escolar",
+        "label": "Receso escolar",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "falla-del-sistema-de-registro-de-asistencia",
+        "label": "Falla del sistema de registro de asistencia",
+        "hora": true,
+        "dias": true
+    },
+    {
+        "value": "cuidados-familiares",
+        "label": "Cuidados familiares",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "cuidados-paternales",
+        "label": "Cuidados paternales",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "asistir-a-honores-a-la-bandera",
+        "label": "Asistir a honores a la bandera",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "en-proceso-de-cambio-de-adscripcion",
+        "label": "En proceso de cambio de adscripcion",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "falla-en-la-lectura-de-huella-digital",
+        "label": "Falla en la lectura de huella digital",
+        "hora": true,
+        "dias": true
+    },
+    {
+        "value": "reunion-o-comision-sindical",
+        "label": "Reunion o comision sindical",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "permiso-por-el-dia-del-servidor-publico",
+        "label": "Permiso por el dia del servidor publico",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "falla-de-la-luz",
+        "label": "Falla de la luz",
+        "hora": true,
+        "dias": true
+    },
+    {
+        "value": "para-crianza-de-hijos-menores-de-2-años",
+        "label": "Para crianza de hijos menores de 2 años",
+        "hora": false,
+        "dias": true
+    },
+    {
+        "value": "licencia-prepensionaria",
+        "label": "Licencia prepensionaria",
+        "hora": false,
+        "dias": true
+    }
+]

@@ -1,0 +1,43 @@
+.carrusel {
+    transition: all ease 0.3s;
+}
+
+.banner-hover:hover {
+    transform: scale(1.04);
+    cursor: pointer;
+}
+
+#DatosPersonales p {
+    margin: 0;
+}
+
+#DatosPersonales .main p {
+    text-align: right;
+}
+
+.TabButton {
+    /* background-color: #4f100c; */
+    transition: all ease 0.3s;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 0.3rem;
+    padding-bottom: 0.3rem;
+}
+
+.TabButton:hover {
+    padding-left: 2rem;
+    padding-right: 2rem;
+    cursor: pointer;
+}
+
+.TabButton.active {
+    padding-left: 2.4rem;
+    padding-right: 2.4rem;
+    padding-top: 0.6rem;
+    padding-bottom: 0.5rem;
+}
+
+#Options {
+    height: 3.5rem;
+    align-items: flex-end;
+}

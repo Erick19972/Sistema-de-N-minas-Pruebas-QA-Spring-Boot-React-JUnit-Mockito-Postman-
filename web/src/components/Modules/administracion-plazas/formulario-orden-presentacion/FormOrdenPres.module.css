@@ -1,0 +1,140 @@
+/* Estilos generales para el formulario */
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: "65vw"px;
+  margin: 0 auto;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.cardTitle {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Estilos para el formulario */
+.formFields {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.formField {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.formField label {
+  font-size: 14px;
+  color: #555;
+}
+
+.formField input,
+.formField textarea {
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.formField input:focus,
+.formField textarea:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.formField textarea {
+  resize: vertical;
+  height: 100px;
+}
+
+/* Estilos del botón */
+button {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Estilos para el modal */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column; 
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 80%;
+  max-width: "65vw"px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.modalBody {
+  padding: 20px;
+  overflow-y: auto; 
+  max-height: 70vh; 
+}
+
+.modalButtonContainer {
+  display: flex;
+  justify-content: flex-end; 
+  padding: 10px 20px;
+  border-top: 1px solid #eee; 
+}
+
+.modalButton {
+  padding: 10px 20px;
+  margin-left: 10px; 
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.modalButton:first-child {
+  background-color: #007bff; 
+  color: white;
+}
+
+.modalButton:first-child:hover {
+  background-color: #0056b3;
+}
+
+.modalButton:last-child {
+  background-color: #e0e0e0; /* Secondary button color */
+  color: #333;
+}
+
+.modalButton:last-child:hover {
+  background-color: #ccc;
+}

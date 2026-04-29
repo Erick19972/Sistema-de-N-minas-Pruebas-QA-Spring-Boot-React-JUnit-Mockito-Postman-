@@ -1,0 +1,114 @@
+databaseChangeLog:
+  # Crear la tabla tipo_movimiento con columna id auto-incremental
+  - changeSet:
+      id: 2025020601
+      author: Janeth Diaz
+      changes:
+        - createTable:
+            tableName: tipo_movimiento_empleado
+            columns:
+              - column:
+                  name: id
+                  type: INTEGER
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: nombre
+                  type: CHARACTER VARYING(50)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: descripcion
+                  type: TEXT
+
+        # Crear la secuencia para tipo_movimiento
+        - createSequence:
+            sequenceName: tipo_movimiento_id_seq
+            startValue: 1
+            incrementBy: 1
+
+        # Modificar la columna 'id' para usar la secuencia
+        - sql:
+            sql: "ALTER TABLE tipo_movimiento_empleado ALTER COLUMN id SET DEFAULT nextval('tipo_movimiento_id_seq');"
+
+  # Crear la tabla movimiento_empleado con columna id auto-incremental
+  - changeSet:
+      id: 2025020602
+      author: Janeth Diaz
+      changes:
+        - createTable:
+            tableName: movimiento_empleado
+            columns:
+              - column:
+                  name: id
+                  type: INTEGER
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: id_numero_empleado
+                  type: INTEGER
+                  constraints:
+                    nullable: false
+              - column:
+                  name: id_tipo_movimiento
+                  type: INTEGER
+                  constraints:
+                    nullable: false
+              - column:
+                  name: fecha_aplicacion
+                  type: DATE
+                  constraints:
+                    nullable: false
+              - column:
+                  name: estado
+                  type: CHARACTER VARYING(20)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: usuario_registro
+                  type: INTEGER
+                  constraints:
+                    nullable: false
+              - column:
+                  name: fecha_registro
+                  type: TIMESTAMP
+                  defaultValueComputed: NOW()
+                  constraints:
+                    nullable: false
+              - column:
+                  name: usuario_actualiza
+                  type: INTEGER
+              - column:
+                  name: fecha_actualiza
+                  type: TIMESTAMP
+
+        # Crear la secuencia para movimiento_empleado
+        - createSequence:
+            sequenceName: movimiento_empleado_id_seq
+            startValue: 1
+            incrementBy: 1
+
+        # Modificar la columna 'id' para usar la secuencia
+        - sql:
+            sql: "ALTER TABLE movimiento_empleado ALTER COLUMN id SET DEFAULT nextval('movimiento_empleado_id_seq');"
+
+        # Agregar claves foráneas
+        - addForeignKeyConstraint:
+            constraintName: fk_movimiento_empleado
+            baseTableName: movimiento_empleado
+            baseColumnNames: id_numero_empleado
+            referencedTableName: empleado
+            referencedColumnNames: id_numero_empleado
+            onDelete: NO ACTION
+            onUpdate: NO ACTION
+
+        - addForeignKeyConstraint:
+            constraintName: fk_movimiento_tipo
+            baseTableName: movimiento_empleado
+            baseColumnNames: id_tipo_movimiento
+            referencedTableName: tipo_movimiento_empleado
+            referencedColumnNames: id
+            onDelete: NO ACTION
+            onUpdate: NO ACTION

@@ -1,0 +1,22 @@
+.documento-a-firmar button {
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+}
+
+.data-documento .data-point {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.data-documento .data-point p {
+    margin: 0;
+}
+
+#modalAccionesDocumento {
+    width: initial !important;
+    max-width: initial !important;
+}
+#modalAccionesDocumento .modal-content {
+    width: 50vw;
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<DataTools.ServerProfiles version="1.0">
+	<profile autoconnect="No" desc=""
+		id="528b4800-237d-11e2-b3e8-e6ab107c2c34" name="Postgres"
+		providerID="org.eclipse.birt.report.data.oda.jdbc">
+		<baseproperties>
+			<property name="odaUser" value="postgres" />
+			<property name="odaDriverClass" value="org.postgresql.Driver" />
+			<property name="odaPassword" value="postgres" />
+			<property name="odaURL" value="jdbc:postgresql://localhost:5432/rh" />
+			<property name="disabledContentBidiFormatStr" value="" />
+		</baseproperties>
+	</profile>
+</DataTools.ServerProfiles>

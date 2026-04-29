@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.3.final using JasperReports Library version 6.21.3-4a3078d20785ebe464f18037d738d12fc98c13cf  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="ReporteFiliacion" pageWidth="910" pageHeight="1040" columnWidth="870" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="d9b36ad5-4235-4faa-8c64-c78829277012">
+	<parameter name="curp" class="java.lang.String"/>
+	<parameter name="primer_apellido" class="java.lang.String"/>
+	<parameter name="segundo_apellido" class="java.lang.String"/>
+	<parameter name="nombre" class="java.lang.String"/>
+	<parameter name="calle" class="java.lang.String"/>
+	<parameter name="numero_exterior" class="java.lang.String"/>
+	<parameter name="poblacion" class="java.lang.String"/>
+	<parameter name="municipio" class="java.lang.String"/>
+	<parameter name="entidad_federativa" class="java.lang.String"/>
+	<parameter name="lugar_nacimiento" class="java.lang.String"/>
+	<parameter name="poblacionnac" class="java.lang.String"/>
+	<parameter name="municipionac" class="java.lang.String"/>
+	<parameter name="estadonac" class="java.lang.String"/>
+	<parameter name="fecha_nacimiento" class="java.util.Date"/>
+	<parameter name="estado_civil" class="java.lang.String"/>
+	<parameter name="nombre_conyuge" class="java.lang.String"/>
+	<parameter name="nombre_padre" class="java.lang.String"/>
+	<parameter name="nombre_madre" class="java.lang.String"/>
+	<parameter name="ano_registro" class="java.lang.Integer"/>
+	<parameter name="acta_numero" class="java.lang.Integer"/>
+	<parameter name="libro" class="java.lang.Integer"/>
+	<parameter name="foja" class="java.lang.Integer"/>
+	<parameter name="numero_cartilla" class="java.lang.String"/>
+	<parameter name="ciudad" class="java.lang.String"/>
+	<parameter name="estado" class="java.lang.String"/>
+	<parameter name="fecha_registro" class="java.util.Date"/>
+	<parameter name="fotoFrontal" class="java.io.InputStream"/>
+	<parameter name="fotoPerfil" class="java.io.InputStream"/>
+	<parameter name="colonia" class="java.lang.String"/>
+	<parameter name="numero_interior" class="java.lang.String"/>
+	<parameter name="codigo_postal" class="java.lang.String"/>
+	<parameter name="nombre_conocido_1" class="java.lang.String"/>
+	<parameter name="domicilio_conocido_1" class="java.lang.String"/>
+	<parameter name="lugar_conocido_1" class="java.lang.String"/>
+	<parameter name="nombre_conocido_2" class="java.lang.String"/>
+	<parameter name="domicilio_conocido_2" class="java.lang.String"/>
+	<parameter name="lugar_conocido_2" class="java.lang.String"/>
+	<parameter name="nombre_familiar_1" class="java.lang.String"/>
+	<parameter name="domicilio_familiar_1" class="java.lang.String"/>
+	<parameter name="lugar_familiar_1" class="java.lang.String"/>
+	<parameter name="nombre_familiar_2" class="java.lang.String"/>
+	<parameter name="domicilio_familiar_2" class="java.lang.String"/>
+	<parameter name="lugar_familiar_2" class="java.lang.String"/>
+	<parameter name="pigmentacion" class="java.lang.String"/>
+	<parameter name="frente" class="java.lang.String"/>
+	<parameter name="nariz" class="java.lang.String"/>
+	<parameter name="senas_visibles" class="java.lang.String"/>
+	<parameter name="pelo" class="java.lang.String"/>
+	<parameter name="ojos" class="java.lang.String"/>
+	<parameter name="estatura" class="java.lang.Integer"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="104" splitType="Stretch">
+			<staticText>
+				<reportElement x="590" y="3" width="70" height="20" uuid="bfdcc12f-5681-458e-95c9-731cd5e74d97"/>
+				<text><![CDATA[FILIACION]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="590" y="23" width="41" height="20" uuid="1d8a1686-0c06-494f-bb87-b8da4e6ba716"/>
+				<text><![CDATA[CURP:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="660" y="23" width="120" height="20" uuid="2f0eddc5-5587-4f4d-b9c4-8d5a6b50f168"/>
+				<textFieldExpression><![CDATA[$P{curp}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="590" y="53" width="60" height="23" uuid="428fb0ac-1a30-4464-bcc5-b78260050308"/>
+				<text><![CDATA[NO. DE REG.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="590" y="83" width="72" height="21" uuid="3caade68-ce9d-4f9e-8c75-efdf8a95dd18"/>
+				<text><![CDATA[NO. DE FOLIO]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="73" splitType="Stretch">
+			<staticText>
+				<reportElement x="21" y="10" width="819" height="48" uuid="aa66cb5e-6050-462c-9403-6f880d27e6fd"/>
+				<text><![CDATA[Los datos personales proporcionados y contenidos en el presente formato, de conformidad con lo que establece la Ley de Protección de Datos Personales en Posesión de los Sujetos Obligados del Estado de Zacatecas y el aviso de privacidad de la Secretaría de Educación de Zacatecas, el cual podrá consultar en la dirección electrónica: http://www.seduzac.gob.mx.portal/documentos/avisos_privacidad/30052019_aps_administrativa.pdf]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="504" splitType="Stretch">
+			<staticText>
+				<reportElement x="20" y="40" width="100" height="20" uuid="746444f1-4241-47c5-a0f5-9b7c94885d8b"/>
+				<text><![CDATA[NOMBRE:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="130" y="40" width="460" height="20" uuid="5be7c911-82f5-4b13-aba2-edb573dc78a5"/>
+				<textFieldExpression><![CDATA[$P{primer_apellido} + " " + $P{segundo_apellido} + " " +$P{nombre}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="10" width="100" height="20" uuid="59e22c66-b741-46c7-a441-b0d82af4809f"/>
+				<text><![CDATA[CLAVE DE COBRO:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="130" y="10" width="200" height="20" uuid="63889467-7b4a-4335-b74e-3d64b79f3f39"/>
+				<text><![CDATA[XI]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="20" y="70" width="100" height="20" uuid="2d7cc041-397f-4ff6-9f76-161a5df1ec2d"/>
+				<text><![CDATA[DOMICILIO:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="130" y="70" width="300" height="20" uuid="53c155f0-c641-4fab-9c39-13ecb4fb69a0"/>
+				<textFieldExpression><![CDATA[$P{calle}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="119" width="100" height="20" uuid="d06ec895-5096-41cb-94ca-6eeaeb1c78ca"/>
+				<text><![CDATA[EXTERIOR: ]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="130" y="119" width="90" height="20" uuid="b7d8a153-f443-409c-98c1-58bd0ef44669"/>
+				<textFieldExpression><![CDATA[$P{numero_exterior}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="149" width="100" height="20" uuid="4e9f2b14-d7e0-4d94-8d33-82b868f1cc7c"/>
+				<text><![CDATA[LUGAR:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="130" y="149" width="510" height="20" uuid="ee7c4ee3-4b4d-44c3-992d-ba779cedf12a"/>
+				<textFieldExpression><![CDATA[$P{municipio} + " " + $P{poblacion} + " " +$P{entidad_federativa}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="181" width="130" height="20" uuid="eb54b5f3-df56-44ac-a887-5612b02748b0"/>
+				<text><![CDATA[LUGAR DE NACIMIENTO:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="170" y="181" width="120" height="20" uuid="6c3393ce-b5b0-4bc7-b8d1-e75715692d6b"/>
+				<textFieldExpression><![CDATA[$P{lugar_nacimiento}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="380" y="180" width="100" height="20" uuid="a4f8f38f-fd6a-4819-9492-a085733d9acf"/>
+				<text><![CDATA[POBLACION:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="490" y="180" width="120" height="20" uuid="136a2c49-7c68-4b13-95bd-3182389d0ab6"/>
+				<textFieldExpression><![CDATA[$P{poblacionnac}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="220" width="100" height="20" uuid="5a0bae64-df12-42c0-872a-ba07cfabe706"/>
+				<text><![CDATA[MUNICIPIO:
+
+]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="130" y="220" width="120" height="20" uuid="ff15c758-6d41-42b0-ae2f-f60ab6e93248"/>
+				<textFieldExpression><![CDATA[$P{municipionac}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="380" y="220" width="100" height="20" uuid="cf705c4e-6f7e-4d46-a697-5fcb1305aa3e"/>
+				<text><![CDATA[ESTADO:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="490" y="220" width="120" height="20" uuid="55bd284a-200e-40aa-b6c7-6d37acb83ce9"/>
+				<textFieldExpression><![CDATA[$P{estadonac}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="260" width="150" height="20" uuid="b0383115-89cb-432b-bbea-a98dd4dc47a8"/>
+				<text><![CDATA[FECHA DE NACIMIENTO:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="180" y="260" width="150" height="20" uuid="9b29941b-60f3-43fe-b97e-1b4070f1182f"/>
+				<textFieldExpression><![CDATA[$P{fecha_nacimiento}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="380" y="260" width="100" height="20" uuid="c079498d-e25c-4450-ae52-e96b3f54d043"/>
+				<text><![CDATA[ESTADO CIVIL:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="490" y="260" width="150" height="20" uuid="41455adc-54ac-4ea0-95d8-2ab09313c4a0"/>
+				<textFieldExpression><![CDATA[$P{estado_civil}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="290" width="130" height="20" uuid="9c7af935-1bc8-4e1a-bc02-7dba1310a218"/>
+				<text><![CDATA[NOMBRE DEL CONYUGUE:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="160" y="290" width="200" height="20" uuid="9cdae0e1-18d4-4319-91e7-0d825ee8739b"/>
+				<textFieldExpression><![CDATA[$P{nombre_conyuge}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="320" width="130" height="20" uuid="043c140c-5eea-43fa-b795-aaf3b9118994"/>
+				<text><![CDATA[NOMBRE DEL PADRE:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="160" y="320" width="200" height="20" uuid="654f6d1e-a9b4-4f11-bba8-1a1e6f0e31f5"/>
+				<textFieldExpression><![CDATA[$P{nombre_padre}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="350" width="130" height="20" uuid="268d06f3-cf13-44b2-ad61-9d20e7963c4f"/>
+				<text><![CDATA[NOMBRE DE LA MADRE:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="160" y="350" width="200" height="20" uuid="ff69a025-1928-4fed-bcd5-5aa79687e566"/>
+				<textFieldExpression><![CDATA[$P{nombre_madre}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="380" y="390" width="130" height="20" uuid="3d148a17-239f-4013-8adb-d48c9a6fc029"/>
+				<text><![CDATA[AÑO:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="520" y="390" width="200" height="20" uuid="bd8abc9d-e586-4ebd-9108-8637b5f29159"/>
+				<textFieldExpression><![CDATA[$P{ano_registro}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="390" width="130" height="20" uuid="820ca450-dac1-475a-a97f-f21da552c351"/>
+				<text><![CDATA[ACTA NUMERO:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="160" y="390" width="200" height="20" uuid="fd2c10bb-9394-4b27-ae60-c95dc3e7ee54"/>
+				<textFieldExpression><![CDATA[$P{acta_numero}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="380" y="420" width="130" height="20" uuid="f459c49f-7c2a-497e-8ad4-e87466ae0f75"/>
+				<text><![CDATA[LIBRO:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="520" y="420" width="200" height="20" uuid="dc6234b5-3a8a-4ad0-9904-5820146d3f9a"/>
+				<textFieldExpression><![CDATA[$P{libro}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="420" width="130" height="20" uuid="26f604aa-5620-45a9-8c70-7200e849bf8a"/>
+				<text><![CDATA[FOJA:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="160" y="420" width="200" height="20" uuid="85806efa-fa90-4ac1-aab6-ddee629c0ec9"/>
+				<textFieldExpression><![CDATA[$P{foja}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="450" width="130" height="20" uuid="bc0d7984-cfdf-4bbf-9b4c-a5aa7e05ebd5"/>
+				<text><![CDATA[CARTILLA SMN:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="160" y="450" width="200" height="20" uuid="28a64f85-21f1-4528-924e-45cf82e88fd2"/>
+				<textFieldExpression><![CDATA[$P{numero_cartilla}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="480" width="130" height="20" uuid="25634883-a3c5-4f1c-8c07-c8dadc755411"/>
+				<text><![CDATA[LUGAR:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="160" y="480" width="200" height="20" uuid="8efc74fd-0871-49fa-a6ac-c024f69214d7"/>
+				<textFieldExpression><![CDATA[$P{ciudad} + " " + $P{estado}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="380" y="480" width="130" height="20" uuid="8eefea7e-b751-41f7-819e-b05ae9af53e4"/>
+				<text><![CDATA[FECHA:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="520" y="480" width="200" height="20" uuid="33c1a9b4-6074-48ba-b9b5-7610fd60b140"/>
+				<textFieldExpression><![CDATA[$P{fecha_registro}]]></textFieldExpression>
+			</textField>
+			<image>
+				<reportElement x="690" y="20" width="100" height="120" uuid="a1aeb0d8-f2ea-43f2-ab05-fd99f35fbe50"/>
+				<imageExpression><![CDATA[$P{fotoFrontal}]]></imageExpression>
+			</image>
+			<image>
+				<reportElement x="690" y="150" width="100" height="120" uuid="50ff5552-0578-46f2-add3-668bf0741a1a"/>
+				<imageExpression><![CDATA[$P{fotoPerfil}]]></imageExpression>
+			</image>
+			<staticText>
+				<reportElement x="20" y="93" width="100" height="20" uuid="d75b1a0c-7aaa-41f5-97fd-07d22050098c"/>
+				<text><![CDATA[COLONIA:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="130" y="93" width="300" height="20" uuid="5c011183-0657-479c-97dc-7946c253961d"/>
+				<textFieldExpression><![CDATA[$P{colonia}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="240" y="120" width="100" height="20" uuid="ba244386-0d2d-43ec-b138-de61f4416a3a"/>
+				<text><![CDATA[INTERIOR:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="350" y="120" width="100" height="20" uuid="fb99d5d8-1387-4ca2-a251-369d52acecfa"/>
+				<textFieldExpression><![CDATA[$P{numero_interior}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="458" y="120" width="100" height="20" uuid="ea24c80e-7973-43ba-8d9a-4b3e2f406cba"/>
+				<text><![CDATA[C.P.]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="568" y="120" width="100" height="20" uuid="2211c9f1-b502-4e49-a019-3a24e1128b46"/>
+				<textFieldExpression><![CDATA[$P{codigo_postal}]]></textFieldExpression>
+			</textField>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="224" splitType="Stretch">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<staticText>
+				<reportElement x="20" y="10" width="244" height="30" uuid="420f179a-fbbf-425e-ae33-56611a357e35"/>
+				<text><![CDATA[REFERENCIAS: (Dos personas que lo conozcan)]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="380" y="10" width="244" height="30" uuid="ffe42b3e-de04-4ae5-a76f-b50c918debd6"/>
+				<text><![CDATA[(Dos parientes)]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="20" y="46" width="100" height="20" uuid="72270426-ec31-4096-ac67-1b2b7f8e1f48"/>
+				<text><![CDATA[NOMBRE:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="130" y="46" width="200" height="20" uuid="b91806ea-3de2-45d7-9fd3-c848e1b3e35e"/>
+				<textFieldExpression><![CDATA[$P{nombre_conocido_1}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="80" width="100" height="20" uuid="5fb71fb0-4573-42b2-aa0a-80180b0518f4"/>
+				<text><![CDATA[DOMICILIO:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="130" y="80" width="200" height="20" uuid="4009243a-f609-40d6-a7a6-ad7f9fecf581"/>
+				<textFieldExpression><![CDATA[$P{domicilio_conocido_1}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="110" width="100" height="20" uuid="5963d89f-c99e-4c00-b864-3484598883d5"/>
+				<text><![CDATA[LUGAR:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="130" y="110" width="200" height="20" uuid="ce361a51-b58c-43df-ae33-8b8d56b2af68"/>
+				<textFieldExpression><![CDATA[$P{lugar_conocido_1}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="136" width="100" height="20" uuid="02def152-4f9a-4682-ad3f-18b1831b207a"/>
+				<text><![CDATA[NOMBRE:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="130" y="136" width="200" height="20" uuid="74ffc38f-bc63-49bd-ac4b-f4859c4f9dac"/>
+				<textFieldExpression><![CDATA[$P{nombre_conocido_2}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="170" width="100" height="20" uuid="dcb7c78b-ab16-4899-8112-56e1fc077a6c"/>
+				<text><![CDATA[DOMICILIO:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="130" y="170" width="200" height="20" uuid="9a29a70f-3dab-4d1f-90d5-2004dcb8fa57"/>
+				<textFieldExpression><![CDATA[$P{domicilio_conocido_2}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="200" width="100" height="20" uuid="b484ac01-7faa-4658-afde-bdac480f83f4"/>
+				<text><![CDATA[LUGAR:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="130" y="200" width="200" height="20" uuid="f88a69ac-1808-4fd8-a6d6-ee10b4966867"/>
+				<textFieldExpression><![CDATA[$P{lugar_conocido_2}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="380" y="50" width="100" height="20" uuid="942613c6-0dde-40f4-a089-918be35c8118"/>
+				<text><![CDATA[NOMBRE:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="490" y="50" width="200" height="20" uuid="b1e59780-2b5d-4da7-a1c5-907bd6226630"/>
+				<textFieldExpression><![CDATA[$P{nombre_familiar_1}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="380" y="84" width="100" height="20" uuid="58b58157-64e6-43bf-aefa-aff9694e7fbb"/>
+				<text><![CDATA[DOMICILIO:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="490" y="84" width="200" height="20" uuid="26d06148-a412-4986-87fc-f75c1a48a9c5"/>
+				<textFieldExpression><![CDATA[$P{domicilio_familiar_1}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="380" y="114" width="100" height="20" uuid="b52df6bb-de1a-4ef6-87f7-5b8287c4d15d"/>
+				<text><![CDATA[LUGAR:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="490" y="114" width="200" height="20" uuid="c9e50291-44de-4f4c-a523-97ef1b181fa2"/>
+				<textFieldExpression><![CDATA[$P{lugar_familiar_1}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="380" y="140" width="100" height="20" uuid="2dcadca6-2b14-4729-ac7a-c0cedbec990c"/>
+				<text><![CDATA[NOMBRE:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="490" y="140" width="200" height="20" uuid="710c60cc-50d2-46a3-ba42-ff0ded2525d1"/>
+				<textFieldExpression><![CDATA[$P{nombre_familiar_2}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="380" y="174" width="100" height="20" uuid="c42855a3-e636-4161-8d9b-6f274aefe548"/>
+				<text><![CDATA[DOMICILIO:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="490" y="174" width="200" height="20" uuid="9949ea56-29c2-49ae-84ce-8753a3f3c2ae"/>
+				<textFieldExpression><![CDATA[$P{domicilio_familiar_2}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="380" y="204" width="100" height="20" uuid="f0c69c86-4fb3-4b7a-b7e8-0a9439bbe21a"/>
+				<text><![CDATA[LUGAR:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="490" y="204" width="200" height="20" uuid="61b78f96-f9d7-4628-b707-037d9f6a8f15"/>
+				<textFieldExpression><![CDATA[$P{lugar_familiar_2}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<summary>
+		<band height="531" splitType="Stretch">
+			<staticText>
+				<reportElement x="20" y="10" width="100" height="20" uuid="8de3b42d-1ba8-46cd-bc87-47926bf77bbd"/>
+				<text><![CDATA[PIGMENTACION:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="130" y="10" width="200" height="20" uuid="a6e6ae64-ac49-47a9-838a-0bb3f2880e3d"/>
+				<textFieldExpression><![CDATA[$P{pigmentacion}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="40" width="100" height="20" uuid="e6b11d6d-6a8e-4a64-8eb0-b9b1042a1253"/>
+				<text><![CDATA[FRENTE:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="130" y="40" width="200" height="20" uuid="d59da9a4-296a-4e6f-939c-bcc13049ffc5"/>
+				<textFieldExpression><![CDATA[$P{frente}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="70" width="100" height="20" uuid="f3eb1249-07a7-4b29-bd53-05d78a9138c8"/>
+				<text><![CDATA[NARIZ:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="130" y="70" width="200" height="20" uuid="33f37b84-3c45-4d23-a39c-9f2d8480a4c4"/>
+				<textFieldExpression><![CDATA[$P{nariz}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="20" y="100" width="100" height="20" uuid="8eef003c-e2eb-4e74-9be5-b03b7155cada"/>
+				<text><![CDATA[SEÑAS PARTICULARES VISIBLES:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="130" y="100" width="200" height="20" uuid="ba7429bd-5c48-460a-8374-da2a3e15f9c1"/>
+				<textFieldExpression><![CDATA[$P{senas_visibles}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="380" y="10" width="100" height="20" uuid="5b590174-8420-457b-9250-1ada990dd01e"/>
+				<text><![CDATA[PELO:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="490" y="10" width="200" height="20" uuid="80c754d3-9679-43e1-9a6d-be67207498f4"/>
+				<textFieldExpression><![CDATA[$P{pelo}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="380" y="40" width="100" height="20" uuid="c4396438-88ab-4e75-b2c5-56e638b1d3c7"/>
+				<text><![CDATA[OJOS:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="490" y="40" width="200" height="20" uuid="76f7511e-9957-4292-90c2-70581f78ab1a"/>
+				<textFieldExpression><![CDATA[$P{ojos}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="380" y="70" width="100" height="20" uuid="f7210fd2-2115-47f1-8a1e-3b7037900d8a"/>
+				<text><![CDATA[ESTATURA:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="490" y="70" width="200" height="20" uuid="6377fa09-a472-4d90-868d-63b730706c6f"/>
+				<textFieldExpression><![CDATA[$P{estatura}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="349" y="493" width="100" height="30" uuid="1ca93d17-42fb-4b3e-bfce-0f2df7397321"/>
+				<text><![CDATA[SELLO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="60" y="200" width="170" height="20" uuid="2b63a6c0-8f4e-427f-8c9f-ed35ce4c86d7"/>
+				<text><![CDATA[HUELLA DEL PULGAR IZQUIERDO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="480" y="200" width="170" height="20" uuid="a51633f9-c637-4231-9e38-a485d8d07da8"/>
+				<text><![CDATA[HUELLA DEL PULGAR DERECHO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="270" y="280" width="170" height="20" uuid="b2ffe92f-6dba-4d37-a773-6016cbc9e414"/>
+				<textElement textAlignment="Center"/>
+				<text><![CDATA[FIRMA DEL INTERESADO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="40" y="380" width="220" height="20" uuid="32683a32-a27a-423d-abd5-004c32cd495c"/>
+				<text><![CDATA[RESPONSABLE DE LA TOMA DE FILIACION]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="450" y="380" width="220" height="20" uuid="6928dabb-e04b-4f2c-9869-27d423b49cdc"/>
+				<textElement textAlignment="Center"/>
+				<text><![CDATA[DIRECTORA DE CAPITAL HUMANO]]></text>
+			</staticText>
+		</band>
+	</summary>
+</jasperReport>

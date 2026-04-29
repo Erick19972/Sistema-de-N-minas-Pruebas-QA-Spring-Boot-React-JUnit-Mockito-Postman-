@@ -1,0 +1,13 @@
+[
+    { "id": 1, "tipo": "ECONÓMICO", "fechaSolicitud": "09/02/2025", "periodo": "09/02/2025 - 16/02/2025", "estado": "APROBADO", "motivo": "Asuntos personales", "observaciones": "Documentación completa" },
+    { "id": 2, "tipo": "TEMPORAL", "fechaSolicitud": "09/02/2025", "periodo": "09/02/2025 - 16/02/2025", "estado": "PENDIENTE", "motivo": "Capacitación profesional", "observaciones": "En revisión" },
+    { "id": 3, "tipo": "TEMPORAL", "fechaSolicitud": "09/02/2025", "periodo": "09/02/2025 - 16/02/2025", "estado": "INJUSTIFICADA", "motivo": "Sin motivo", "observaciones": "En revisión" },
+    { "id": 4, "tipo": "TEMPORAL", "fechaSolicitud": "09/02/2025", "periodo": "09/02/2025 - 16/02/2025", "estado": "INJUSTIFICADA", "motivo": "Sin motivo", "observaciones": "En revisión" },
+    { "id": 5, "tipo": "TEMPORAL", "fechaSolicitud": "09/02/2025", "periodo": "09/02/2025 - 16/02/2025", "estado": "INJUSTIFICADA", "motivo": "Sin motivo", "observaciones": "En revisión" },
+    { "id": 6, "tipo": "ECONÓMICO", "fechaSolicitud": "09/02/2025", "periodo": "09/02/2025 - 16/02/2025", "estado": "APROBADO", "motivo": "Asuntos personales", "observaciones": "Documentación completa" },
+    { "id": 7, "tipo": "ECONÓMICO", "fechaSolicitud": "09/02/2025", "periodo": "09/02/2025 - 16/02/2025", "estado": "APROBADO", "motivo": "Asuntos personales", "observaciones": "Documentación completa" },
+    { "id": 8, "tipo": "ECONÓMICO", "fechaSolicitud": "09/02/2025", "periodo": "09/02/2025 - 16/02/2025", "estado": "APROBADO", "motivo": "Asuntos personales", "observaciones": "Documentación completa" },
+    { "id": 9, "tipo": "TEMPORAL", "fechaSolicitud": "09/02/2025", "periodo": "09/02/2025 - 16/02/2025", "estado": "INJUSTIFICADA", "motivo": "Sin motivo", "observaciones": "En revisión" },
+    { "id": 10, "tipo": "TEMPORAL", "fechaSolicitud": "09/02/2025", "periodo": "09/02/2025 - 16/02/2025", "estado": "INJUSTIFICADA", "motivo": "Sin motivo", "observaciones": "En revisión" },
+    { "id": 11, "tipo": "TEMPORAL", "fechaSolicitud": "09/02/2025", "periodo": "09/02/2025 - 16/02/2025", "estado": "PENDIENTE", "motivo": "Capacitación profesional", "observaciones": "En revisión" }
+]

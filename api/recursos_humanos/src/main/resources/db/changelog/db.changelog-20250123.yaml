@@ -1,0 +1,98 @@
+databaseChangeLog:
+  # Crear la tabla tipos_movimientos con columna id auto-incremental
+  - changeSet:
+      id: 2025012301
+      author: Janeth Diaz
+      changes:
+        - createTable:
+            tableName: tipos_movimientos
+            columns:
+              - column:
+                  name: id
+                  type: INTEGER
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: descripcion
+                  type: VARCHAR(100)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: id_perfil_usuario
+                  type: INTEGER
+              - column:
+                  name: activo
+                  type: BOOLEAN
+                  defaultValueBoolean: true
+                  constraints:
+                    nullable: false
+
+        # Crear la secuencia para tipos_movimientos
+        - createSequence:
+            sequenceName: tipos_movimientos_id_seq
+            startValue: 1
+            incrementBy: 1
+
+        # Modificar la columna 'id' para usar la secuencia
+        - sql:
+            sql: "ALTER TABLE tipos_movimientos ALTER COLUMN id SET DEFAULT nextval('tipos_movimientos_id_seq');"
+
+  # Crear la tabla movimientos_laborales con columna id auto-incremental
+  - changeSet:
+      id: 2025012302
+      author: Janeth Diaz
+      changes:
+        - createTable:
+            tableName: movimientos_laborales
+            columns:
+              - column:
+                  name: id
+                  type: INTEGER
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: id_tipo_movimiento
+                  type: INTEGER
+              - column:
+                  name: fecha_registro
+                  type: TIMESTAMP
+                  defaultValueComputed: NOW()
+                  constraints:
+                    nullable: false
+              - column:
+                  name: id_usuario_registra
+                  type: INTEGER
+              - column:
+                  name: id_usuario_actualiza
+                  type: INTEGER
+              - column:
+                  name: motivo
+                  type: TEXT
+                  constraints:
+                    nullable: false
+              - column:
+                  name: activo
+                  type: BOOLEAN
+                  constraints:
+                    nullable: false
+
+        # Crear la secuencia para movimientos_laborales
+        - createSequence:
+            sequenceName: movimientos_laborales_id_seq
+            startValue: 1
+            incrementBy: 1
+
+        # Modificar la columna 'id' para usar la secuencia
+        - sql:
+            sql: "ALTER TABLE movimientos_laborales ALTER COLUMN id SET DEFAULT nextval('movimientos_laborales_id_seq');"
+
+        - addForeignKeyConstraint:
+            constraintName: fk_tipo_movimiento
+            baseTableName: movimientos_laborales
+            baseColumnNames: id_tipo_movimiento
+            referencedTableName: tipos_movimientos
+            referencedColumnNames: id
+            onDelete: NO ACTION
+            onUpdate: NO ACTION

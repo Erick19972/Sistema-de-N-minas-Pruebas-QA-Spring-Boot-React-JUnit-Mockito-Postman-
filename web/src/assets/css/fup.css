@@ -1,0 +1,9 @@
+/* Target the ::after pseudo-element of the button inside .accordion-header */
+#MainAccordion .accordion-header button::after {
+    filter: brightness(0) invert(1); /* Makes the arrow white */
+  }
+  
+  /* Ensure the arrow stays white when the accordion is open (not collapsed) */
+  #MainAccordion .accordion-header button:not(.collapsed)::after {
+    filter: brightness(0) invert(1); /* Keep it white when open */
+  }

@@ -1,0 +1,2 @@
+ALTER TABLE IF EXISTS public.empleado
+	ALTER COLUMN act_inact DROP NOT NULL;

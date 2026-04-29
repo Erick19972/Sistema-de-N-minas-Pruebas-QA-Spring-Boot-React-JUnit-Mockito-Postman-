@@ -1,0 +1,79 @@
+{
+    "prefix": "/img/cartelera",
+    "principal": [
+      {
+        "title": "Promoción Vertical",
+        "description": "Convocatoria del proceso de promoción a categorías con funciones directivas o de supervisión en Educación Básica 2025 - 2026",
+        "src": "/img/cartelera/Slider-Portal-1920X456-C.jpg",
+        "esLink": false,
+        "url": null,
+        "activo": true
+      },
+      {
+        "title": "Promoción Vertical",
+        "description": "Convocatoria del proceso de promoción a categorías con funciones directivas o de supervisión en Educación Básica 2025 - 2026",
+        "src": "/img/cartelera/promocionMesaTrabajo.png",
+        "esLink": false,
+        "url": null,
+        "activo": true
+      },
+      {
+        "title": "Promoción Vertical",
+        "description": "Convocatoria del proceso de promoción a categorías con funciones directivas o de supervisión en Educación Básica 2025 - 2026",
+        "src": "/img/cartelera/Banner_Ecoems_ok.jpg",
+        "esLink": false,
+        "url": null,
+        "activo": true
+      },
+      {
+        "title": "Promoción Vertical",
+        "description": "Convocatoria del proceso de promoción a categorías con funciones directivas o de supervisión en Educación Básica 2025 - 2026",
+        "src": "/img/cartelera/banner_lineadelavida_1980x430.jpg",
+        "esLink": false,
+        "url": null,
+        "activo": true
+      },
+      {
+        "title": "Promoción Vertical",
+        "description": "Convocatoria del proceso de promoción a categorías con funciones directivas o de supervisión en Educación Básica 2025 - 2026",
+        "src": "/img/cartelera/Banner_Vida_Saludable_2.png",
+        "esLink": false,
+        "url": null,
+        "activo": true
+      }
+    ],
+    "lateral": [
+      {
+        "title": "Mejoredu",
+        "description": "Mejoredu te invita a conocer sus productos institucionales.",
+        "src": "/img/cartelera/mejoredu.jpg",
+        "esLink": false,
+        "url": null,
+        "activo": true
+      },
+      {
+        "title": "Mejoredu",
+        "description": "Mejoredu te invita a conocer sus productos institucionales.",
+        "src": "/img/cartelera/card-vidasaludable.jpg",
+        "esLink": false,
+        "url": null,
+        "activo": true
+      },
+      {
+        "title": "Mejoredu",
+        "description": "Mejoredu te invita a conocer sus productos institucionales.",
+        "src": "/img/cartelera/card-lineadelavida.jpg",
+        "esLink": false,
+        "url": null,
+        "activo": true
+      },
+      {
+        "title": "Mejoredu",
+        "description": "Mejoredu te invita a conocer sus productos institucionales.",
+        "src": "/img/cartelera/card-becaritacetina.jpg",
+        "esLink": false,
+        "url": null,
+        "activo": true
+      }
+    ]
+  }

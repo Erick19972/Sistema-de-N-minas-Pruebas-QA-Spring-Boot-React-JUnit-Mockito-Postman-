@@ -1,0 +1,25 @@
+.file-card-text {
+  max-width: 22rem;
+}
+
+.documentos-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* @media (max-width: 1080px) {
+  .file-card-text {
+    max-width: 15rem;
+  }
+}
+
+@media (max-width: 830px) {
+  .file-card-text {
+    max-width: 10rem;
+  }
+}
+
+@media (max-width: 432px) {
+  .file-card-text {
+    max-width: 8rem;
+  }
+} */

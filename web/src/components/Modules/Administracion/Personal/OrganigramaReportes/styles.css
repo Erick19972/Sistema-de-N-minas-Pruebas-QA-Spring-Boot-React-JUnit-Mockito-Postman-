@@ -1,0 +1,106 @@
+/* styles.css */
+
+/* Contenedor principal */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f9;
+  height: 100vh;
+}
+
+/* Título */
+.title {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Contenedor del selector */
+.input-container {
+  margin-bottom: 20px;
+}
+
+.input {
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 250px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.input:hover {
+  border-color: #888;
+}
+
+.input:focus {
+  border-color: #007bff;
+}
+
+/* Contenedor de ReactFlow */
+.reactflow-container {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: white;
+}
+
+/* Contenedor de los botones */
+.button-container {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+}
+
+.button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
+
+/* Asegura que todo quede bien alineado */
+@media (max-width: 768px) {
+  .reactflow-container {
+    height: 50vh;
+  }
+
+  .input {
+    width: 200px;
+  }
+
+  .button-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .button {
+    margin-bottom: 10px;
+  }
+}
+
+.react-flow__controls button {
+  color: white !important;
+  background-color: rgba(255, 255, 255, 0.1) !important; /* Opcional: fondo semitransparente */
+}
+
+.react-flow__controls button:hover {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+}
+

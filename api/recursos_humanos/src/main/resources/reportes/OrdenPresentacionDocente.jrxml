@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.3.final using JasperReports Library version 6.21.3-4a3078d20785ebe464f18037d738d12fc98c13cf  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="OrdenPresentacionDocente" pageWidth="612" pageHeight="792" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="4c3b83d4-b911-49b4-8b67-2963e0b391a0">
+	<parameter name="fechaRegistro" class="java.lang.String"/>
+	<parameter name="textoNombramiento" class="java.lang.String"/>
+	<parameter name="textoNombramiento2" class="java.lang.String"/>
+	<parameter name="orden" class="java.lang.String"/>
+	<parameter name="orden2" class="java.lang.String"/>
+	<parameter name="nombramiento" class="java.lang.String"/>
+	<parameter name="idOrden" class="java.lang.String"/>
+	<parameter name="cicloEscolar" class="java.lang.String"/>
+	<parameter name="proceso" class="java.lang.String"/>
+	<parameter name="nivel" class="java.lang.String"/>
+	<parameter name="nombreDocente" class="java.lang.String"/>
+	<parameter name="origen" class="java.lang.String"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="82" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="60" width="570" height="20" uuid="bddf772e-6b2f-47eb-882e-f3999351a837"/>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA["Guadalupe, Zac., a " + $P{fechaRegistro}]]></textFieldExpression>
+			</textField>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="64" splitType="Stretch">
+			<textField>
+				<reportElement x="1" y="0" width="570" height="64" uuid="35275f97-8598-4c64-876a-caf9f9525431"/>
+				<textElement>
+					<font size="11"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{textoNombramiento} + $P{nombramiento} + $P{textoNombramiento2}]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="74" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="570" height="30" uuid="34d59625-eb5e-41c5-8e02-a07c88ee1f6e"/>
+				<textElement textAlignment="Center">
+					<font size="19" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA["ORDEN DE PRESENTACIÓN No. " + $P{idOrden}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="30" width="570" height="20" uuid="e0b058f8-1985-4edc-b96c-12f0f69dcbb3"/>
+				<textElement textAlignment="Center">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Ciclo escolar " + $P{cicloEscolar}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="54" width="570" height="20" uuid="71379b33-d3d1-4441-a037-4db3bff4971e"/>
+				<textFieldExpression><![CDATA["Para " + $P{proceso} + " al Servicio Público Educativo en el nivel de " + $P{nivel} + " a favor de: "]]></textFieldExpression>
+			</textField>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="150" splitType="Stretch">
+			<textField>
+				<reportElement x="1" y="0" width="569" height="20" uuid="7bfeb7a9-6e37-42a2-b689-05669f2df06e"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA["C. " + $P{nombreDocente}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="108" width="571" height="42" uuid="b0384036-dc0f-4ccb-8c21-39a2e6616c8f"/>
+				<textElement>
+					<font size="11"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{orden} + $P{proceso} + $P{orden2}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="1" y="26" width="569" height="80" uuid="f9a85219-a876-43d5-97ef-3f68a248f992"/>
+				<textElement>
+					<font size="11"/>
+				</textElement>
+				<text><![CDATA[Por lo que le notifico a usted, que deberá entregarlo ante la Autoridad Jerárquica Superior Inmediata, a fin de darle posesión de su cargo y empleo. La autoridad antes mencionada, dispondrá de tres días naturales para entregar en el área de personal de la Dirección Regional correspondiente, el inicio de labores y horario de trabajo respectivos para que el área correspondiente de la Dirección Regional, remita al día siguiente, al Departamento del nivel Educativo de adscripción, la documentación respectiva.]]></text>
+			</staticText>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="70" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="10" width="100" height="20" uuid="79c95e5d-9fe8-43ec-a682-4415842735de"/>
+				<textElement>
+					<font size="11" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Observaciones.]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="0" y="30" width="570" height="40" uuid="884672e8-99be-413d-9dc7-ff63ad3439c8"/>
+				<textElement>
+					<font size="11"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Origen de la vacancia: " + $P{origen}]]></textFieldExpression>
+			</textField>
+		</band>
+	</columnFooter>
+	<pageFooter>
+		<band height="163" splitType="Stretch">
+			<staticText>
+				<reportElement x="1" y="142" width="379" height="20" uuid="413643d3-8414-4bde-8dee-0ccbc3b27310"/>
+				<text><![CDATA[www.seduzac.gob.mx]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="112" width="380" height="30" uuid="889a1a93-8c5d-4721-8ef0-e1f943907243"/>
+				<text><![CDATA[Lateral José López Portillo No. 305, Fracc. Dependencias Federal, C.P. 98618, Guadalupe, Zacatecas, México.]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="401" y="112" width="160" height="30" uuid="3b7c75fd-a587-47db-a6e3-330e07f63270"/>
+				<textFieldExpression><![CDATA["490 923 9600 Ext. 3628"]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageFooter>
+	<summary>
+		<band height="15" splitType="Stretch"/>
+	</summary>
+</jasperReport>

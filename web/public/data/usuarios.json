@@ -1,0 +1,7 @@
+[
+    { "rfc": "TEST2025", "password": "dev2025", "nombre": "Admin Tester", "rol": "admin", "foto": "owl1.jpg" },
+    { "rfc": "DRCT2025", "password": "dev2025", "nombre": "Director Tester", "rol": "director", "foto": "owl1.webp" },
+    { "rfc": "SUPT2025", "password": "dev2025", "nombre": "Supervisor Tester", "rol": "supervisor", "foto": "owl1.jpg" },
+    { "rfc": "MSTT2025", "password": "dev2025", "nombre": "Maestro Tester", "rol": "maestro", "foto": "owl1.jpg" },
+    { "rfc": "PAET2025", "password": "dev2025", "nombre": "PAE Tester", "rol": "pae", "foto": "owl1.jpg" }
+]

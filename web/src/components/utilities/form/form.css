@@ -1,0 +1,88 @@
+/* Para las clases referentes a solicitudes de pagos usare el prefijo  sp-*/
+
+.sp-side-steps{
+    flex: 0 0 calc(20% - 5px);
+}
+
+.sp-side-form{
+    flex: 0 0 calc(80% - 5px);
+}
+
+.sp-side-steps ul{
+    padding: 0;
+    border: solid 0.5px #A6A6A6;
+    border-radius: 16px;
+}
+
+.sp-side-steps ul li.sp-li-item {
+    list-style: none;
+    border-bottom: solid 0.5px #A6A6A6;
+    padding: 10px;
+    height: 55px;
+}
+
+.sp-side-steps ul li.sp-li-item:last-child{
+    border-bottom: none;
+}
+
+.sp-li-icon{
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #202020;
+    color: white;
+    text-align: center;
+    margin-right: 15px;
+}
+
+.sp-li-text{
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.flecha-select{
+    width: 100%;
+    position: relative;
+    display: inline-block;
+}
+
+.card-body select{
+    width: 100%;
+    padding-right: 40px;
+    appearance: none;
+}
+
+.arrow-icon {
+    position: absolute;
+    font-size: 32px !important;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: #595959;
+}
+
+.custom-item{
+    border-bottom: solid 0.5px #8b8b8b;
+    margin: 10px 0;
+}
+
+.modal-lv-2{
+    padding: 0 30px;
+    background-color: #00000088;
+    backdrop-filter: blur(10px);
+    border-radius: 5px;
+}
+
+.input-error {
+    border: 0.5px solid red !important;
+}
+
+.error-text {
+    color: red;
+}
+
+.disabled-form{
+    background-color: #EBEBEB !important;
+    cursor: not-allowed;
+}

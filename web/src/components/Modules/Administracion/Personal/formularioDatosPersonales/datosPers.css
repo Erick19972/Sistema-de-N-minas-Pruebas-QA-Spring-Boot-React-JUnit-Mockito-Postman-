@@ -1,0 +1,40 @@
+.domicilio-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  gap: 15px; 
+  width: 100%;
+  margin-bottom: 20px; 
+}
+
+.domicilio-container input,
+.domicilio-container textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%; 
+}
+
+h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  /* margin-top: 20px; */
+  padding: 10px 20px; 
+  width: auto; 
+  align-self:flex-start; 
+  background-color: #007bff; 
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+

@@ -1,0 +1,87 @@
+:root {
+  --primary-red: #8b0000;
+  --light-grey-bg: #f8f8f8;
+  --dark-text: #333;
+  --light-text: #666;
+  --border-color: #ddd;
+  --card-radius: 16px;
+  --transition-speed: 0.3s;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--light-grey-bg);
+}
+
+/* Centrado total */
+.actualizacion-sistema-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Caja principal */
+.content-box {
+  background-color: white;
+  padding: 60px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--card-radius);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+  width: 100%;
+  max-width: 900px;
+  box-sizing: border-box;
+}
+
+/* Sección de actualización */
+.update-section {
+  text-align: center;
+  width: 100%;
+  max-width: 700px;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  background-color: #fafafa;
+  transition: box-shadow var(--transition-speed) ease;
+}
+
+.update-section:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+}
+
+/* Botón uniforme */
+.update-button {
+  background-color: var(--primary-red);
+  color: white;
+  border: none;
+  padding: 20px 40px;
+  font-size: 1.25rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color var(--transition-speed) ease, transform 0.2s ease;
+  width: 300px; /* Mismo tamaño para todos */
+  max-width: 100%;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.update-button:hover {
+  background-color: #a00000;
+  transform: scale(1.03);
+}
+
+/* Texto debajo del botón */
+.last-update-info {
+  margin-top: 20px;
+  font-size: 1.05em;
+  color: var(--light-text);
+  font-style: italic;
+}
